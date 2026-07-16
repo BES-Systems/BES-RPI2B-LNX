@@ -1,0 +1,5 @@
+images/*.img
+kernel/linux/*.o
+kernel/linux/*.ko
+rootfs/*
+toolchain/*
